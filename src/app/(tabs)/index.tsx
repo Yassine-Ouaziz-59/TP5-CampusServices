@@ -1,7 +1,6 @@
 import { Link } from 'expo-router';
 import { View, Text, Pressable, StyleSheet } from 'react-native';
 
-// ال Pressable كيولي زر بفضل Link باش يفتح قائمة الخدمات
 export default function Accueil() {
   return (
     <View style={styles.page}>

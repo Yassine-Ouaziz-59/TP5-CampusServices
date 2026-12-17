@@ -2,7 +2,6 @@ import { FlatList, Text, View, StyleSheet } from 'react-native';
 import { services } from '../../data/services';
 import { CarteService } from '../../components/CarteService';
 
-// كل عنصر من الغرافيك كيخرج كarta خاصة بيه
 export default function ListeServices() {
   return (
     <View style={styles.page}>

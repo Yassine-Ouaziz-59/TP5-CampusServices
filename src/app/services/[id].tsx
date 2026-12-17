@@ -2,13 +2,11 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { View, Text, Pressable, StyleSheet } from 'react-native';
 import { services } from '../../data/services';
 
-// كيقرأ ال id من العنوان وكيجيب الخدمة اللي كاتطابقو
 export default function DetailService() {
   const { id } = useLocalSearchParams<{ id?: string }>();
   const router = useRouter();
   const service = services.find((element) => element.id === id);
 
-  // إلا مакاينش صفحة سبقة، كيرجع لقائمة الخدمات
   function revenir() {
     if (router.canGoBack()) router.back();
     else router.replace('/services');

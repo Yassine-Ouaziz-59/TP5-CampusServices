@@ -1,6 +1,5 @@
 import { View, Text, StyleSheet } from 'react-native';
 
-// هاد الصفحة كتعطي معلومات صغيرة على المشروع
 export default function Informations() {
   return (
     <View style={styles.page}>

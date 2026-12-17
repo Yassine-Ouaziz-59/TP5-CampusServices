@@ -1,4 +1,3 @@
-// ال id كيميز كل خدمة وكيتم تمريرو فالعنوان
 export type Service = {
   id: string;
   nom: string;

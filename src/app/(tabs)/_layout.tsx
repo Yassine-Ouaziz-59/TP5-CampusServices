@@ -1,6 +1,5 @@
 import { Tabs } from 'expo-router';
 
-// هادو هما التبويبات الثلاثة اللي كيظهروا تحت الشاشة
 export default function OngletsLayout() {
   return (
     <Tabs screenOptions={{

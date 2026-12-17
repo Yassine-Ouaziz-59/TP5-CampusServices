@@ -4,7 +4,6 @@ import type { Service } from '../data/services';
 
 type Props = { service: Service };
 
-// كل كarta كتعطي رابط للصفحة ديالها باستعمال ال id
 export function CarteService({ service }: Props) {
   return (
     <Link href={{ pathname: '/services/[id]', params: { id: service.id } }} asChild>
