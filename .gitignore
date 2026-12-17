@@ -27,6 +27,20 @@ npm-debug.*
 yarn-debug.*
 yarn-error.*
 
+# IDE et outils locaux
+.vscode/
+.claude/
+
+# Captures conservées localement pour le rapport
+captures/
+
+# Fichiers temporaires et caches
+.cache/
+.temp/
+temp/
+tmp/
+*.log
+
 # macOS
 .DS_Store
 *.pem

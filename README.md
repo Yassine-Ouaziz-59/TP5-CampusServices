@@ -46,4 +46,4 @@ npm run lint
 npx expo export --platform web
 ```
 
-Les captures des tests sont rangées dans le dossier `captures/`.
+Les captures des tests sont conservées localement dans `captures/` et ne sont pas publiées dans ce dépôt.
